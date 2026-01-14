@@ -1,3 +1,38 @@
+:root {
+     font-family: "Alice", serif;
+     line-height: 150%;
+     color: #573a37;
+}
+
+body {
+    background-image: url(assets/principal.jpeg);
+    background-size: cover;
+}
+
+#page {
+    width: 800px;
+    padding: 24px;
+    background-color: #F0E8C2;
+    border-radius: 24px;
+    margin: 48px auto;
+    box-sizing: border-box;
+}
+
+
 img {
     border-radius: 16px;
+    height: 500px;
+    width: 750px;
+}
+
+h1{
+    line-height: 140%;
+}
+
+h2{
+    font-size: 24px;
+}
+
+h1, h2 {
+    color: #291b1a;
 }
